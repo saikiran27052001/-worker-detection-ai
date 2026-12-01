@@ -1,0 +1,26 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Datasets and generated results
+datasets/
+frames/
+runs/
+
+# AI model weights
+*.pt
+
+# Images and videos
+*.jpg
+*.jpeg
+*.png
+*.mp4
+*.avi
+*.webm
+*.mov
+
+# Environment and system files
+.env
+.env.*
+.DS_Store
