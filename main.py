@@ -1,4 +1,4 @@
-
+from config import DEVICE
 from ultralytics import YOLO
 
 # Load our pretrained model
@@ -7,7 +7,7 @@ model = YOLO("yolo26n.pt")
 # Process the video frame by frame
 results = model.predict(
     source="traffic.mp4",
-    device="mps",
+    device=DEVICE,
     save=True,
     conf=0.4,
     stream=True

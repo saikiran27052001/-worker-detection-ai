@@ -1,3 +1,4 @@
+from config import DEVICE
 from ultralytics import YOLO
 
 # Load your trained pothole model
@@ -8,7 +9,7 @@ model = YOLO(
 # Test it on a validation image
 results = model.predict(
     source="datasets/potholes/ready/images/val",
-    device="mps",
+    device=DEVICE,
     conf=0.12,
     save=True
 )

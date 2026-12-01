@@ -34,9 +34,9 @@ for image in images:
         )
 
     downloaded += 1
-    print(f"Downloaded {downloaded}/500")
+    print(f"Downloaded {downloaded}/2286")
 
-    if downloaded == 500:
+    if downloaded == 2286:
         break
 
 print(f"\nCompleted: {downloaded} image-label pairs")

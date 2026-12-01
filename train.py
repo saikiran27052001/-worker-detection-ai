@@ -1,3 +1,4 @@
+from config import DEVICE
 from ultralytics import YOLO
 
 # Load pretrained model
@@ -9,7 +10,7 @@ results = model.train(
     epochs=20,
     imgsz=640,
     batch=8,
-    device="mps",
+    device=DEVICE,
     workers=0,
     project="runs/pothole",
     name="first_training"
